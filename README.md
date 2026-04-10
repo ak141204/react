@@ -1,2 +1,2 @@
 # react
-fro performing cloud operations
+for performing cloud operations
